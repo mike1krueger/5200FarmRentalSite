@@ -93,3 +93,6 @@ input:focus,textarea:focus{border-bottom-color:var(--tan);box-shadow:0 1px 0 var
 .lbn{position:fixed;left:clamp(16px,3vw,48px);top:50%;width:56px;height:56px;margin-top:-28px;border-radius:50%;border:1px solid var(--line);outline:1px solid rgba(200,189,154,.4);outline-offset:5px;background:rgba(18,48,34,.55);color:var(--cream);font-size:22px;cursor:pointer;opacity:.8;font-family:inherit}.lbn.r{left:auto;right:clamp(16px,3vw,48px)}.lbn:hover{opacity:1;background:var(--g)}
 #lbc{position:fixed;top:24px;right:32px;width:44px;height:44px;background:none;border:0;color:var(--cream);font-size:34px;font-weight:300;opacity:.6;cursor:pointer}#lbc:hover{opacity:1}
 @media(max-width:700px){#lbimg{width:92vw}.lbn{width:44px;height:44px}}
+/* rented notice */
+.rented{background:var(--dk);color:var(--cream);text-align:center;padding:14px 5vw;font-size:14px;letter-spacing:.12em;text-transform:uppercase;line-height:1.5}
+.rented a{color:#d3c8a4;white-space:nowrap}
